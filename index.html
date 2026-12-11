@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Яйца Бенедикт. Стандарт</title>
+<style>
+@font-face{font-family:"On";font-weight:400 900;src:url(fonts/onest-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"On";font-weight:400 900;src:url(fonts/onest-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Mk";src:url(fonts/vibes-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Mk";src:url(fonts/vibes-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2212}
+:root{--cream:#f4ecde;--br:#3b2314;--br2:#2b180d;--or:#c9781a;--mu:#dda62f;--fg:var(--br);--mut:rgba(59,35,20,.62);--ln:rgba(59,35,20,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:10px}body{background:#0d0b0a;overflow:hidden;font-family:"On",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:192rem;height:108rem;transform:translate(-50%,-50%);overflow:hidden}
+section{position:absolute;inset:0;display:none;overflow:hidden;background:var(--cream);color:var(--fg);font-size:2.3rem;line-height:1.3}
+section.on{display:block}
+section.b{background:var(--br);--fg:#f4ecde;--mut:rgba(244,236,222,.6);--ln:rgba(244,236,222,.16)}
+section::before,section::after{content:"";position:absolute;pointer-events:none;z-index:3}
+section::before{left:0;right:0;top:7rem;bottom:7rem;border-top:.15rem solid var(--ln);border-bottom:.15rem solid var(--ln)}
+section::after{top:0;bottom:0;left:7rem;right:7rem;border-left:.15rem solid var(--ln);border-right:.15rem solid var(--ln)}
+h1,h2{font-weight:800;letter-spacing:-.045em;line-height:.94;position:absolute;z-index:4}
+h2{font-size:8rem;left:11rem;top:11rem}
+.or{color:var(--or)}.b .or{color:var(--mu)}
+.logo{position:absolute;right:1.5rem;top:10rem;writing-mode:vertical-rl;font:400 4.2rem/1 "Mk",cursive;color:var(--fg);z-index:6;white-space:nowrap}
+.ft{position:absolute;left:11rem;right:11rem;bottom:0;height:7rem;display:flex;align-items:center;justify-content:space-between;font-size:1.7rem;color:var(--mut);z-index:6}
+.ft b{font-weight:700;color:var(--fg);margin-left:1.4rem}
+.x{position:absolute;width:2.6rem;height:2.6rem;z-index:5;transform:rotate(8deg)}.x::before,.x::after{content:"";position:absolute;left:0;right:0;top:50%;height:.7rem;margin-top:-.35rem;background:var(--fg);border-radius:.2rem}.x::before{transform:rotate(45deg)}.x::after{transform:rotate(-45deg)}.x.o::before,.x.o::after{background:var(--or)}
+.chef{position:absolute;object-fit:contain;z-index:5;pointer-events:none;filter:drop-shadow(0 .6rem 1rem rgba(0,0,0,.22))}
+.rk{display:inline-grid;place-items:center;width:3.2rem;height:3.2rem;border-radius:50%;font-weight:800;font-size:1.9rem;line-height:1;vertical-align:middle;font-style:normal;letter-spacing:0}
+.rk-S{background:#b3261e;color:#fff}.rk-Q{background:#e3ac33;color:#2b180d}.rk-E{background:#4d7a46;color:#fff}
+.sm{font-size:1.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--or)}.b .sm{color:var(--mu)}
+[data-f]{opacity:0;transform:translateY(1.2rem);transition:opacity .3s,transform .3s}[data-f].in{opacity:1;transform:none}
+.fo[data-f]{opacity:.88;transform:none}.fo[data-f].in{opacity:0}
+[data-edit]{outline:none;border-bottom:.15rem dashed transparent;cursor:text}[data-edit]:hover,[data-edit]:focus{border-bottom-color:var(--or)}
+#prog{position:fixed;left:0;bottom:0;height:3px;background:#c9781a;z-index:9;transition:width .3s}
+/* 1 обложка */
+.cv h1{font-size:27rem;left:10rem;top:31rem;line-height:.86}.cv h1 span{display:block;padding-left:47rem}
+.cv .food{position:absolute;left:44rem;top:-37rem;width:98rem;z-index:5;filter:drop-shadow(0 2rem 2.4rem rgba(40,20,5,.3))}
+.cv .bread{position:absolute;left:8rem;top:84rem;width:40rem;z-index:5;transform:rotate(-8deg);filter:drop-shadow(0 1.4rem 1.6rem rgba(40,20,5,.3))}
+.cv .t1{position:absolute;left:11rem;top:12rem;width:34rem;font-size:2.6rem;line-height:1.15;color:var(--or);z-index:4}
+.cv .t2{position:absolute;left:138rem;top:80.5rem;font-size:3rem;z-index:6}
+.cv .team{position:absolute;left:58rem;top:92rem;width:80rem;font-size:2rem;color:var(--mut);z-index:6}.cv .team b{color:var(--fg);font-weight:600}
+.cv .chef{left:152rem;top:27rem;height:27rem;transform:rotate(7deg)}
+/* 2 продукты */
+.in2 h2{font-size:9rem}.in2 .nt{position:absolute;left:124rem;top:13rem;width:50rem;font-size:2.1rem;color:var(--mut);z-index:4}
+.in2 .pan{position:absolute;left:0;right:0;top:44rem;bottom:7rem;background:var(--mu)}
+.in2 .cards{position:absolute;left:11rem;top:49rem;width:170rem;height:47rem;display:grid;grid-template-columns:repeat(8,1fr);gap:1.8rem;z-index:4}
+.in2 figure{background:var(--br2);display:flex;flex-direction:column;align-items:center;padding:2.4rem 1.6rem 0}
+.in2 figure img{width:15.5rem;height:19rem;object-fit:contain}
+.in2 figcaption{margin-top:2.4rem;text-align:center;color:#f4ecde;font-size:2rem;line-height:1.2}.in2 figcaption b{display:block;font-size:3.2rem;font-weight:800;letter-spacing:-.03em;color:var(--mu);margin-bottom:.6rem}
+/* 3 инструменты */
+.tl .strip{position:absolute;left:11rem;top:11rem;width:170rem;height:44rem;display:grid;grid-template-columns:repeat(6,1fr);gap:1.2rem;z-index:4}
+.tl .strip div{background:#17100b;display:grid;place-items:center}.tl .strip img{width:22rem;height:26rem;object-fit:contain}
+.tl .cp{position:absolute;left:11rem;top:57.5rem;width:170rem;display:grid;grid-template-columns:repeat(6,1fr);gap:1.2rem;z-index:4;font-size:1.9rem;color:var(--or)}.tl .cp b{display:block;color:var(--fg);font-size:2.5rem;font-weight:700;line-height:1.1;margin-bottom:.4rem}
+.tl h2{top:auto;bottom:11rem;font-size:9.4rem}
+.tl .inf{position:absolute;left:112rem;bottom:12rem;width:38rem;font-size:2.2rem;color:var(--mut);z-index:4}.tl .inf b{display:block}
+.tl .chef{right:11rem;bottom:9rem;height:24rem}
+/* 4 слои */
+.ly h2{font-size:8.4rem;width:52rem}
+.ly .sub{position:absolute;left:11rem;top:40rem;width:40rem;font-size:2.3rem;color:var(--mut);z-index:4}
+.ly .ph{position:absolute;left:64rem;top:0;width:64rem;height:108rem;object-fit:cover;z-index:4}
+.ly .fo{position:absolute;left:64rem;width:64rem;background:#0b0908;z-index:5}
+.ly .lb{position:absolute;left:137rem;width:42rem;transform:translateY(-50%);z-index:6}
+.ly .lb.in{transform:translateY(-50%)}
+.ly .lb::before{content:"";position:absolute;right:100%;top:2.4rem;width:calc(137rem - var(--x) - 2rem);margin-right:1.6rem;height:.2rem;background:var(--mu)}
+.ly .lb::after{content:"";position:absolute;left:calc(var(--x) - 137rem);top:2.4rem;width:1.4rem;height:1.4rem;margin:-.6rem 0 0 -1rem;border-radius:50%;background:var(--mu)}
+.ly .lb b{display:flex;align-items:center;gap:1.2rem;font-size:3.6rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.ly .lb u{display:grid;place-items:center;flex:none;width:4.8rem;height:4.8rem;border-radius:50%;background:var(--mu);color:var(--br2);text-decoration:none;font-size:2.8rem;letter-spacing:0}
+.ly .lb span,.ly .lb i{display:block;padding-left:6rem;font-size:2.1rem;font-style:normal}.ly .lb span{color:var(--mut);margin-top:.5rem}.ly .lb i{color:var(--mu);font-weight:600}
+/* 5-6 базовая последовательность */
+.bp h2{font-size:8rem}
+.bp .meta{position:absolute;left:112rem;top:11.5rem;width:69rem;display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 3rem;z-index:4}.bp .meta dd{font-size:2.1rem;font-weight:500;line-height:1.2;margin-top:.3rem}
+.bp .note{position:absolute;left:112rem;top:12rem;width:56rem;font-size:2.3rem;color:var(--mut);z-index:4}
+.bp .grid{position:absolute;left:11rem;top:33rem;width:170rem;height:63rem;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;z-index:4}
+.bp .c{position:relative;padding:2.2rem 2.4rem;border-top:.15rem solid var(--ln);border-left:.15rem solid var(--ln);overflow:hidden}.bp .c:nth-child(4n+1){border-left:0}
+.bp .c .n{position:absolute;right:1.4rem;top:-.6rem;font-size:15rem;font-weight:800;letter-spacing:-.05em;line-height:1;color:rgba(244,236,222,.08)}
+.bp .c .t{font-size:2.6rem;font-weight:800;color:var(--mu)}
+.bp .c h3{font-size:3.4rem;font-weight:800;letter-spacing:-.03em;line-height:1.02;margin:5.2rem 0 1.2rem;position:relative}
+.bp .c .w{font-size:1.9rem;color:var(--mut);line-height:1.3}.bp .c .w b{font-size:1.4rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-right:.7rem}.bp .c .w b:nth-of-type(2){margin-left:1.2rem}
+.bp .c .i{font-size:2.2rem;font-weight:500;line-height:1.22;margin-top:1rem}.bp .c .i .rk{margin-right:.9rem}
+.lgd .rk{width:2.6rem;height:2.6rem;font-size:1.5rem;margin:0 .6rem 0 1.6rem}
+/* 7-10 операционная карта */
+.sk .strip{position:absolute;left:11rem;top:11rem;width:170rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;z-index:4}
+.sk figure img{display:block;width:100%;height:41.6rem;object-fit:cover}
+.sk figcaption{padding-top:1.8rem}.sk .k{display:flex;align-items:center;gap:1.2rem;font-size:1.9rem;color:var(--mut)}.sk .k b:first-child{font-size:4.6rem;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--or)}.sk .k i{margin-left:auto;font-style:normal;font-weight:600}
+.sk h3{font-size:2.9rem;font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:.8rem 0 .6rem}.sk .sg{font-size:2rem;color:var(--mut)}
+.sk h2{top:79rem;font-size:6.6rem;width:80rem}
+.sk .sqe{position:absolute;left:97rem;top:79.5rem;width:84rem;display:grid;grid-template-columns:repeat(3,1fr);gap:2.6rem;z-index:4;font-size:1.95rem;line-height:1.28}.sk .sqe b{display:flex;align-items:center;gap:.9rem;font-size:1.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.9rem}.sk .sqe b .rk{width:2.8rem;height:2.8rem;font-size:1.6rem}
+/* 11 зоны внимания */
+.rz h2{font-size:7.4rem;width:112rem}
+.rz .grid{position:absolute;left:11rem;top:35rem;width:112rem;height:61rem;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;z-index:4}
+.rz .c{position:relative;padding:2.6rem 2.8rem;border-top:.15rem solid var(--ln);border-left:.15rem solid var(--ln);overflow:hidden}.rz .c:nth-child(odd){border-left:0}
+.rz .c .n{position:absolute;right:1.6rem;top:-1rem;font-size:19rem;font-weight:800;letter-spacing:-.05em;line-height:1;color:rgba(244,236,222,.08)}
+.rz .c h3{display:flex;align-items:center;gap:1.4rem;font-size:4.2rem;font-weight:800;letter-spacing:-.03em;margin-bottom:2rem;position:relative}.rz .c h3 .rk{width:4.4rem;height:4.4rem;font-size:2.6rem}
+.rz .c p{font-size:2.3rem;line-height:1.25;margin-top:1.2rem;position:relative}.rz .c p .sm{display:block;margin-bottom:.2rem}.rz .c p:first-of-type{color:var(--mut)}
+.rz .ph{position:absolute;left:129rem;top:0;width:63rem;height:108rem;object-fit:cover;z-index:4}.rz .logo{color:#f4ecde;text-shadow:0 0 1rem rgba(0,0,0,.6)}
+/* 12 точечный урок */
+.op h2{font-size:7.6rem}.op .tg{position:absolute;right:11rem;top:12rem;text-align:right;z-index:4}.op .tg p{font-size:2.1rem;color:var(--mut);margin-top:.6rem;width:44rem}
+.op .p{position:absolute;top:36rem;width:84rem;height:56rem;display:flex;z-index:4}.op .p img{width:56rem;height:56rem;object-fit:cover;background:#0b0908}
+.op .p div{flex:1;padding:2.6rem 2.6rem;color:#f4ecde;font-size:2.05rem;line-height:1.3}.op .nok div{background:var(--br)}.op .ok div{background:var(--mu);color:var(--br2)}
+.op .p strong{display:block;font-size:6.4rem;font-weight:800;letter-spacing:-.04em;line-height:1}.op .p em{display:block;font-style:normal;font-size:1.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:.6rem 0 2rem}.op .nok em{color:#f08a7c}.op .ok em{color:#2f5a2a}
+.op .p h3{font-size:2.7rem;font-weight:800;letter-spacing:-.02em;line-height:1.08;margin-bottom:1.2rem}.op .p p+p{font-weight:700;margin-top:1.2rem;padding-top:1.2rem;border-top:.15rem solid currentColor}
+.op .chk{position:absolute;left:11rem;top:94.5rem;font-size:2.1rem;color:var(--mut);z-index:4}
+/* 13 отклонения */
+.ct .pn{position:absolute;left:0;top:0;width:98rem;height:108rem;background:var(--br);z-index:1}
+.ct .list{position:absolute;left:11rem;top:12rem;width:80rem;z-index:4;color:#f4ecde}
+.ct .r{position:relative;padding:0 0 0 8rem;height:20.5rem}.ct .r::before{content:"";position:absolute;left:0;top:1.6rem;width:5rem;height:.5rem;background:var(--mu)}
+.ct .r h3{font-size:3.4rem;font-weight:800;letter-spacing:-.03em;line-height:1.05}.ct .r p{font-size:2.2rem;color:rgba(244,236,222,.66);margin-top:.9rem;width:60rem}.ct .r i{display:block;font-style:normal;font-size:1.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-top:.9rem}
+.ct .food{position:absolute;left:112rem;top:-17rem;width:92rem;z-index:5;filter:drop-shadow(0 2rem 2.4rem rgba(40,20,5,.3))}
+.ct h2{left:106rem;top:52rem;font-size:7.6rem}
+.ct .ver{position:absolute;left:106rem;top:73rem;width:44rem;font-size:2.1rem;color:var(--mut);z-index:4}.ct .ver b{color:var(--fg)}
+.ct .chef{right:11rem;bottom:9rem;height:25rem;transform:rotate(5deg)}
+.ct::before,.ct::after{z-index:3}
+/* 14 финал */
+.en h1{font-size:31rem;left:10rem;top:20rem}
+.en .q{position:absolute;left:12rem;top:54rem;font-size:5rem;font-weight:700;letter-spacing:-.03em;color:var(--or);z-index:4}
+.en .food{position:absolute;left:86rem;top:50rem;width:112rem;z-index:5;filter:drop-shadow(0 2rem 2.4rem rgba(40,20,5,.3))}
+.en .chef{left:150rem;top:10rem;height:27rem;transform:rotate(7deg)}
+.en .team{position:absolute;left:11rem;top:88rem;width:70rem;font-size:2.1rem;color:var(--mut);z-index:6}.en .team b{color:var(--fg);font-weight:600}
+/* кухня */
+.ponly{display:none!important}
+.kt{background:#0b0806;color:#f4ecde;--fg:#f4ecde;--mut:rgba(244,236,222,.7);--ln:transparent}
+.kt .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:0 55%;animation:kbg 26s ease-in-out infinite alternate;transform-origin:22% 60%}
+@keyframes kbg{from{transform:scale(1)}to{transform:scale(1.07)}}
+.kt .sh{position:absolute;inset:0;background:linear-gradient(to left,rgba(11,8,6,.88) 0,rgba(11,8,6,.55) 38%,transparent 62%),linear-gradient(to top,rgba(11,8,6,.9) 0,transparent 34%);z-index:2}
+.kt .kl{position:absolute;left:121rem;top:7.2rem;font-size:1.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;z-index:6;display:flex;align-items:center;gap:1rem}.kt .kl u{width:1.4rem;height:1.4rem;border-radius:50%;background:#e23b2e;animation:rec 1.4s steps(2) infinite}@keyframes rec{50%{opacity:.2}}
+.kt .win{position:absolute;left:121rem;top:11rem;width:60rem;height:54rem;overflow:hidden;z-index:5;border:.3rem solid #f4ecde;background:#000;box-shadow:0 2rem 5rem rgba(0,0,0,.6)}
+.kt .kp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.kt .kp[data-f]{transform:scale(1.12);transition:opacity .6s,transform 7s ease-out}.kt .kp.in{transform:scale(1)}
+.kt .kc{position:absolute;right:11rem;top:68rem;width:100rem;text-align:right;z-index:6;transition:opacity .4s}.kt .kc[data-f]{opacity:0;transform:none}.kt .kc.cur{opacity:1}
+.kt .ks{font-size:1.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.kt .kn{display:flex;justify-content:flex-end;align-items:baseline;gap:2rem;font-size:2.4rem;margin-top:.6rem}.kt .kn b{font-size:6.4rem;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--mu)}.kt .kn span{font-weight:700}.kt .kn i{font-style:normal;color:var(--mut);font-variant-numeric:tabular-nums}
+.kt .kc h3{font-size:5.6rem;font-weight:800;letter-spacing:-.04em;line-height:1;margin:.4rem 0 1rem}
+.kt .kg{font-size:2.6rem;color:var(--mut)}.kt .kr{font-size:2.6rem;font-weight:600;margin-top:.6rem}.kt .kr .rk{margin-right:1rem}
+.kt .tl{position:absolute;left:11rem;right:11rem;top:96.4rem;height:.8rem;display:flex;gap:.4rem;z-index:6}.kt .tl i{background:rgba(244,236,222,.22)}.kt .tl i[data-f]{opacity:1;transform:none;transition:background .3s}.kt .tl i.in{background:var(--mu)}
+.kt .logo{text-shadow:0 0 1rem #000}
+.still .kt .kc:not(.cur){opacity:0!important}.still .kt .bg{animation:none}
+.still [data-f]{opacity:1!important;transform:none!important;transition:none}.still .fo[data-f]{opacity:0!important}.still .ly .lb{transform:translateY(-50%)!important}
+@media print{@page{size:1920px 1080px;margin:0}html{font-size:10px!important}body{background:none;overflow:visible}#prog{display:none}#stage{position:static;transform:none;width:auto;height:auto;overflow:visible}
+section{display:block!important;position:relative;inset:auto;width:192rem;height:108rem;break-after:page;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[data-f]{opacity:1!important;transform:none!important}.fo[data-f]{opacity:0!important}.ly .lb{transform:translateY(-50%)!important}.ponly{display:block!important}.kt .kp:not([data-f="0"]),.kt .kc:not([data-f="0"]){opacity:0!important}.kt .tl i:not([data-f="0"]){background:rgba(244,236,222,.22)!important}.kt .bg{animation:none}}
+
+.cv .ft{left:54rem}
+.in2 figure{justify-content:center;padding:0 1.4rem}.in2 figure img{width:17rem;height:21rem}.in2 figcaption{font-size:2.2rem}.in2 figcaption b{font-size:3.4rem}
+.tl .cp{font-size:2.1rem}.tl .cp b{font-size:2.8rem}
+.logo{font-size:4.8rem;top:9.5rem}
+.bp .c{padding:2.4rem 2.6rem}.bp .c h3{font-size:3.8rem;margin:5.6rem 0 1.3rem}.bp .c .w{font-size:2.1rem}.bp .c .w b{font-size:1.5rem}.bp .c .i{font-size:2.5rem;margin-top:1.2rem}
+.bp .meta dd{font-size:2.3rem}.bp .meta{left:106rem;width:75rem}
+.sk .sqe b{display:inline-grid;margin:0;font-size:1.6rem;letter-spacing:0;text-transform:none}
+.sk .sqe div>b{display:flex;align-items:center;gap:.9rem;font-size:1.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1rem}
+.sk .sqe{font-size:2.2rem;top:79rem}.sk .sg{font-size:2.2rem}.sk h3{font-size:3.1rem}.sk h2{font-size:7.4rem;top:78rem}
+
+.logo{font-size:5.4rem;right:.9rem}
+.rz .ft{right:70rem}.rz .c p{font-size:2.6rem}
+.ct .food{left:104rem;top:-19rem;width:79rem}.ct .ft span:first-child{color:rgba(244,236,222,.6)}
+.ct .r p{font-size:2.5rem;width:66rem}.ct .r h3{font-size:3.8rem}
+.op .p img{width:50rem}.op .p div{font-size:2.35rem;padding:2.8rem 3rem}.op .p h3{font-size:3.1rem}
+.en .ft span:last-child{visibility:hidden}
+
+.kick{position:absolute;left:11rem;top:8.1rem;font-size:1.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--fg);z-index:6;display:flex;align-items:center;gap:1.2rem;white-space:nowrap}
+.kick b{background:var(--or);color:#fff;padding:.35rem 1rem .3rem;letter-spacing:.08em}.b .kick b,.kt .kick b{background:var(--mu);color:var(--br2)}
+h2{top:12.5rem}.tl h2{top:auto}.sk h2{top:78rem}.bp .meta,.bp .note{top:13rem}.in2 .nt{top:14.5rem}.ly .sub{top:42rem}.op .tg{top:14rem}.tl .strip{top:12.5rem;height:43rem}
+.kt .kp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.kt .kp[data-f]{transform:scale(1.1);transition:opacity .7s,transform 9s ease-out}.kt .kp.in{transform:scale(1)}
+.kt .sh{background:linear-gradient(to top,rgba(11,8,6,.82) 0,transparent 20%),linear-gradient(to bottom,rgba(11,8,6,.55) 0,transparent 16%)}
+.kt .kick{top:4.6rem;text-shadow:0 0 1rem #000}
+.kt .kc{right:11rem;top:9rem;width:46rem;text-align:left;background:rgba(11,8,6,.66);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:2.6rem 3rem 3rem;border-left:.5rem solid var(--mu)}
+.kt .kn{justify-content:flex-start;margin-top:1rem}.kt .kn b{font-size:8rem}.kt .kn i{margin-left:auto}
+.kt .kc h3{font-size:4.6rem;line-height:1.02;margin:1rem 0 1.2rem}.kt .kg{font-size:2.5rem}.kt .kr{font-size:2.5rem;margin-top:1.2rem;padding-top:1.2rem;border-top:.15rem solid rgba(244,236,222,.25)}
+
+@media print{.kt .kc[data-f="0"]{opacity:1!important;-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(11,8,6,.8)}.kt .kp[data-f="0"]{transform:none!important}}
+
+.in2 figure{background:none;justify-content:flex-start;padding:1rem 0 0}.in2 figure img{width:19rem;height:24rem;filter:drop-shadow(0 1.6rem 1.4rem rgba(60,30,0,.35))}
+.in2 figcaption{color:var(--br2);font-size:2.3rem;font-weight:500;margin-top:2rem}.in2 figcaption b{color:var(--br2);font-size:3.8rem}
+.in2 .cards{top:50rem;height:46rem}
+.tl .strip div{background:none}.tl .strip img{width:25rem;height:30rem;filter:drop-shadow(0 1.8rem 1.6rem rgba(60,30,0,.28))}
+.tl .strip{height:38rem;top:14rem}.tl .cp{top:54rem;text-align:center}
+
+.bf h2{font-size:5.6rem;top:11.4rem;white-space:nowrap}
+.sheet{position:absolute;left:11rem;top:19.5rem;width:170rem;height:79.5rem;background:#fbf7ee;color:#2b180d;border:.25rem solid #2b180d;z-index:4;display:flex;flex-direction:column;font-size:1.95rem;line-height:1.15}
+.sheet .hd{display:flex;height:5.4rem;border-bottom:.2rem solid #2b180d;flex:none}.sheet .hd span{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border-right:.15rem solid #2b180d;font-weight:600;padding:0 1rem}.sheet .hd span:last-child{border:0}.sheet .hd .w{flex:1.6;font-size:2.6rem;font-weight:800;letter-spacing:-.02em}.sheet .hd small{font-size:1.5rem;font-weight:400;color:rgba(43,24,13,.65)}
+.sheet .hd .c{flex:.7;flex-direction:row;gap:.8rem;align-items:baseline;background:#dda62f}.sheet .hd .c b{font-size:3.6rem;font-weight:800}
+.sheet .sf{height:3.6rem;flex:none;display:flex;align-items:center;justify-content:center;gap:1.2rem;background:#e7ded0;color:#b3261e;font-weight:700;border-bottom:.2rem solid #2b180d}.sheet .sf .rk{width:2.6rem;height:2.6rem;font-size:1.6rem}
+.sheet table{flex:1;width:100%;border-collapse:collapse;table-layout:fixed}
+.sheet th{height:4.2rem;font-size:1.6rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#3b2314;color:#f4ecde;text-align:left;padding:0 1.2rem;border-right:.1rem solid rgba(244,236,222,.3)}
+.sheet td{padding:0 1.2rem;border-bottom:.12rem solid rgba(43,24,13,.3);border-right:.12rem solid rgba(43,24,13,.3);vertical-align:middle}
+.sheet tr>:nth-child(1){width:6rem;text-align:center}.sheet tr>:nth-child(2){width:42rem}.sheet tr>:nth-child(3){width:25rem}.sheet tr>:nth-child(4){width:30rem}.sheet tr>:nth-child(6){width:15rem}.sheet tr>:nth-child(7){width:9rem;text-align:center}.sheet tr>:nth-child(8){width:7rem;text-align:center;border-right:0}
+.sheet td.n{font-weight:800;font-size:2.3rem;color:#c9781a}.sheet td.o{font-weight:700;font-size:2.15rem}.sheet td.k{font-size:1.6rem;color:rgba(43,24,13,.6)}
+.sheet td.t{position:relative}.sheet td.t b{display:inline-block;width:3.4rem;font-size:2.4rem;font-weight:800}.sheet td.t i{position:absolute;left:5.4rem;top:50%;height:1rem;margin-top:-.5rem;max-width:calc(100% - 6.4rem);background:#dda62f}
+.sheet td.q .rk{width:2.9rem;height:2.9rem;font-size:1.8rem}
+.sheet tr:nth-child(odd) td{background:rgba(59,35,20,.045)}
+.sheet tr.sum td{background:#e7ded0;border-bottom:0;font-size:1.7rem}.sheet tr.sum td.o{font-size:2.15rem}.sheet tr.sum td.t b{font-size:2.8rem;width:auto}
+.sheet .fo2{height:3.4rem;flex:none;display:flex;border-top:.2rem solid #2b180d;font-size:1.7rem}.sheet .fo2 span{flex:1;display:flex;align-items:center;justify-content:center;border-right:.15rem solid #2b180d}.sheet .fo2 span:last-child{border:0}.sheet .fo2 .w{flex:4;font-weight:600}
+.sheet [data-edit]{border-bottom:0}
+
+.sheet tr>:nth-child(5){width:auto}.sheet tr>:nth-child(2){width:40rem}.sheet td{white-space:nowrap;overflow:hidden}
+
+.gt h2{font-size:6rem;top:11.2rem;white-space:nowrap}
+.gt .gm{position:absolute;left:11rem;top:18.6rem;width:170rem;font-size:1.9rem;color:var(--mut);z-index:4;white-space:nowrap;overflow:hidden}.gt .gm b{color:var(--mu);font-weight:600;margin:0 .7rem 0 2.6rem}.gt .gm b:first-child{margin-left:0}.gt .gm span{color:#f4ecde}
+.gt .gh{position:absolute;left:11rem;top:23.4rem;width:170rem;height:3rem;display:flex;align-items:center;font-size:1.5rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);z-index:5}
+.gt .n{width:6rem;flex:none}.gt .o{width:37rem;flex:none}.gt .w{width:38rem;flex:none}
+.gt .gb{position:absolute;left:92rem;top:23.4rem;width:89rem;height:73.6rem;z-index:3}
+.gt .bn{position:absolute;top:3.4rem;bottom:0;border-left:.15rem solid rgba(244,236,222,.28);padding:.5rem 0 0 1rem;font-size:1.5rem;line-height:1.15}.gt .bn.alt{background:rgba(244,236,222,.045)}.gt .bn b{display:block;font-weight:700;color:#f4ecde}.gt .bn i{font-style:normal;color:var(--mut)}
+.gt .gg{position:absolute;left:11rem;top:31.2rem;width:170rem;height:65.6rem;display:grid;grid-template-rows:repeat(16,1fr);z-index:5}
+.gt .gr{display:flex;align-items:center;border-top:.12rem solid rgba(244,236,222,.13);font-size:1.75rem}
+.gt .gr .n{font-size:2.5rem;font-weight:800;color:var(--mu);letter-spacing:-.03em}
+.gt .gr .o{font-size:2.3rem;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.gt .gr .w{color:var(--mut);white-space:nowrap;overflow:hidden;padding-right:1rem}.gt .gr .w b{font-size:1.3rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-right:.6rem}.gt .gr .w b:nth-of-type(2){margin-left:1.2rem}
+.gt .ch{position:relative;width:89rem;flex:none;height:100%;margin-left:5rem}
+.gt .bar{position:absolute;top:50%;height:2.6rem;margin-top:-1.3rem;background:var(--mu);display:flex;align-items:center;justify-content:center}.gt .bar.s{background:#d9584a}.gt .bar u{text-decoration:none;font-style:normal;font-weight:800;font-size:1.7rem;color:#2b180d}
+.gt .par{position:absolute;top:50%;height:2.6rem;margin-top:-1.3rem;display:flex;align-items:center;padding-left:1.4rem;font-style:normal;font-size:1.6rem;color:#f4ecde;background:repeating-linear-gradient(135deg,rgba(221,166,47,.3) 0 .8rem,rgba(221,166,47,.14) .8rem 1.6rem);border:.12rem dashed rgba(221,166,47,.7)}
+.gt .bd{position:absolute;top:50%;margin-top:-1.4rem}.gt .bd .rk{width:2.8rem;height:2.8rem;font-size:1.7rem}
+.gt .tx{position:absolute;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:1.75rem;color:#f4ecde}
+.gt .gr[data-f]{transform:none}
+
+.gt .n{width:5rem}.gt .o{width:40rem}.gt .w{width:31rem}
+.gt .gr .o{font-size:2.15rem}.gt .gr .w{font-size:1.55rem}.gt .gr .w b{font-size:1.2rem}
+.gt .gm{font-size:1.8rem}.gt .gm b{margin-left:2rem}
+
+.gt .o{width:35rem}.gt .w{width:36rem}.gt .gr .w{font-size:1.5rem}
+
+.gt .gr .o{font-size:2rem}.gt .gr .w{font-size:1.45rem}.gt .gr .w b{font-size:1.1rem;margin-right:.5rem}
+
+.kt .ck{position:absolute;left:11rem;top:9.4rem;width:19rem;z-index:6;filter:drop-shadow(0 1rem 2rem rgba(0,0,0,.6))}
+.kt .ck text{fill:#f4ecde;font-family:On,sans-serif;text-anchor:middle}.kt .ck .nm text{font-size:15px;font-weight:700}.kt .ck .dg{font-size:24px;font-weight:800;fill:#dda62f;font-variant-numeric:tabular-nums}
+.kt .kb{position:absolute;left:11rem;top:84.6rem;z-index:6;display:flex;align-items:baseline;gap:1.6rem;text-shadow:0 0 1.6rem #000}
+.kt .kb b{font-size:9.6rem;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--mu);font-variant-numeric:tabular-nums}.kt .kb span{font-size:3rem;font-weight:600;color:#f4ecde}.kt .kb i{font-style:normal;font-size:2.2rem;color:var(--mut);margin-left:1.6rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.kt .tl{height:1rem}.kt .tl i.cur{background:linear-gradient(to right,var(--mu) var(--p,100%),rgba(244,236,222,.22) var(--p,100%))!important}
+.kt .sh{background:linear-gradient(to top,rgba(11,8,6,.9) 0,transparent 28%),linear-gradient(to bottom,rgba(11,8,6,.55) 0,transparent 16%)}
+
+.kt .ck .dg{display:none}
+@media print{.kt .kp:not([data-f="0"]),.kt .kc:not([data-f="0"]){display:none!important}.kt .kc{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.kt .ck{filter:none}.kt .kb{text-shadow:none}}
+
+@media print{.kt .tl i[data-f="0"]{background:var(--mu)!important}}
+
+.gt .bar{min-width:2.8rem}.cv h1{font-size:21rem}.cv h1 span{padding-left:30rem}
+
+.gt .par{white-space:nowrap;overflow:hidden}
+</style></head><body>
+<div id="stage">
+<section class="cv">
+  <i class="x" style="left:128rem;top:25rem"></i><i class="x" style="left:36rem;top:79rem"></i><i class="x o" style="left:172rem;top:86rem"></i>
+  <p class="t1">Стандарт операции<br>по видео Гордона Рамзи</p>
+  <img class="food" src="img/gen/hero.png" alt="Яйца Бенедикт">
+  <h1>Яйца<span>Бенедикт</span></h1>
+  <p class="t2"><b>Процесс:</b> приготовление яиц Бенедикт, 4 штуки</p>
+  <img class="chef" src="img/gen/chef-hello.png" alt="">
+  <img class="bread" src="img/gen/muffin.png" alt="">
+  <p class="team">Разработчики: <b data-edit="team">Гамкрелидзе Екатерина, Симонова Дарья, Кунцевич Ксения, Медведева Анастасия, Романко Оксана</b></p>
+  <div class="ft"><span>Операционный менеджмент · ВШБ НИУ ВШЭ · семинар 4</span><span>2026</span></div>
+</section>
+
+<section class="in2 b" data-sec="БПО · материалы">
+  <p class="kick"><b>Задание 1</b>БПО · материалы</p>
+  <h2>Восемь продуктов.<br><span class="or">Четыре Бенедикта</span></h2>
+  <p class="nt">Масло, уксус и лимон: наша оценка, в видео количество не названо.</p>
+  <div class="pan"></div>
+  <div class="cards"><figure><img src="img/gen/eggs.png" alt="Яйца"><figcaption><b>7 шт.</b>Яйца</figcaption></figure><figure><img src="img/gen/butter.png" alt="Сливочное масло"><figcaption><b>200 г</b>Сливочное масло</figcaption></figure><figure><img src="img/gen/tarragon.png" alt="Уксус на эстрагоне"><figcaption><b>2 ч. л.</b>Уксус на эстрагоне</figcaption></figure><figure><img src="img/gen/lemon.png" alt="Лимон"><figcaption><b>½ шт.</b>Лимон</figcaption></figure><figure><img src="img/gen/muffin.png" alt="Английские маффины"><figcaption><b>2 шт.</b>Английские маффины</figcaption></figure><figure><img src="img/gen/ham.png" alt="Пармская ветчина"><figcaption><b>4 ломтика</b>Пармская ветчина</figcaption></figure><figure><img src="img/gen/salt.png" alt="Соль и перец"><figcaption><b>по щепотке</b>Соль и перец</figcaption></figure><figure><img src="img/gen/wvin.png" alt="Белый винный уксус"><figcaption><b>1 ст. л.</b>Белый винный уксус</figcaption></figure></div>
+</section>
+
+<section class="tl" data-sec="БПО · инструменты">
+  <p class="kick"><b>Задание 1</b>БПО · инструменты и информация</p>
+  <div class="strip"><div><img src="img/gen/t-pot.png" alt="Две кастрюли"></div><div><img src="img/gen/t-bowl.png" alt="Миска и венчик"></div><div><img src="img/gen/t-sauce.png" alt="Сотейник"></div><div><img src="img/gen/t-pan.png" alt="Сковорода и щипцы"></div><div><img src="img/gen/t-board.png" alt="Доска и нож"></div><div><img src="img/gen/t-cup.png" alt="Чашка и шумовка"></div></div>
+  <div class="cp"><p><b>Две кастрюли</b>операции 1, 5, 11–14</p><p><b>Миска и венчик</b>операции 3–7</p><p><b>Сотейник</b>операции 2, 6</p><p><b>Сковорода и щипцы</b>операции 9–10, 12</p><p><b>Доска и нож</b>операция 8</p><p><b>Чашка и шумовка</b>операции 14–15</p></div>
+  <h2>Шесть инструментов<br>и одна плита</h2>
+  <p class="inf"><b class="sm">Информация</b>Лист стандарта висит у плиты, на уровне глаз.</p>
+  <img class="chef" src="img/gen/chef-fry.png" alt="">
+  <i class="x" style="left:100rem;top:76rem"></i>
+</section>
+
+<section class="ly b" data-sec="БПО · состав порции">
+  <p class="kick"><b>Задание 1</b>БПО · состав порции</p>
+  <h2>Собираем<br>снизу вверх</h2>
+  <p class="sub">Номера показывают, в каком порядке слои появляются в работе. Рядом операции, которые отвечают за слой.</p>
+  <img class="ph" src="img/gen/float.jpg" alt="Слои порции">
+  <i class="fo" data-f="1" style="top:0rem;height:30rem"></i><i class="fo" data-f="4" style="top:30rem;height:26rem"></i><i class="fo" data-f="3" style="top:56rem;height:20rem"></i><i class="fo" data-f="2" style="top:76rem;height:32rem"></i><div class="lb" data-f="1" style="top:12rem;--x:106rem"><b><u>1</u>Голландский соус</b><span>3 желтка, 200 г масла</span><i>операции 01–07</i></div><div class="lb" data-f="4" style="top:45rem;--x:110rem"><b><u>4</u>Яйцо пашот</b><span>4 шт.</span><i>операции 11, 13–16</i></div><div class="lb" data-f="3" style="top:66rem;--x:112rem"><b><u>3</u>Пармская ветчина</b><span>4 ломтика</span><i>операции 09, 12</i></div><div class="lb" data-f="2" style="top:86rem;--x:114rem"><b><u>2</u>Английский маффин</b><span>2 шт., 4 половинки</span><i>операции 08, 10</i></div>
+  <i class="x o" style="left:30rem;top:84rem"></i>
+</section>
+
+<section class="gt b" data-sec="БПО · базовая последовательность" data-lg='<span class="lgd"><b class="rk rk-S">S</b>безопасность<b class="rk rk-Q">Q</b>качество</span>'>
+  <p class="kick"><b>Задание 1</b>БПО · базовая последовательность операций</p>
+  <h2>16 операций, <span class="or">11 мин 50 с</span></h2>
+  <p class="gm"><b>Процесс:</b> приготовление яиц Бенедикт, 4 штуки<b>Разработчики:</b> <span>Гамкрелидзе, Симонова, Кунцевич, Медведева, Романко</span><b>Исполнитель:</b> повар горячего цеха<b>Версия:</b> 1.0 · <span data-edit="date">декабрь 2026</span></p>
+  <div class="gh"><span class="n">№</span><span class="o">Операция</span><span class="w">Инструменты и материалы</span><span class="c">Время, секунды · что критично</span></div>
+  <div class="gb"><div class="bn" style="left:0.00rem;width:34.47rem"><b>Голландский соус</b><i>0–275 с</i></div><div class="bn alt" style="left:34.47rem;width:25.07rem"><b>Основа и вода</b><i>275–475 с</i></div><div class="bn" style="left:59.54rem;width:29.46rem"><b>Пашот и подача</b><i>475–710 с</i></div></div>
+  <div class="gg"><div class="gr" data-f="1"><b class="n">01</b><span class="o">Поставить воду для водяной бани</span><span class="w"><b>Чем</b>плита, кастрюля<b>Из чего</b>вода</span><div class="ch"><i class="par" style="left:1.88rem;width:11.91rem"></i><i class="bar" style="left:0.00rem;width:1.88rem"><u>15</u></i><span class="tx r" style="left:14.99rem">Вода греется, пока идут операции 2–4.</span></div></div><div class="gr" data-f="1"><b class="n">02</b><span class="o">Растопить сливочное масло</span><span class="w"><b>Чем</b>сотейник<b>Из чего</b>масло, 200 г</span><div class="ch"><i class="bar" style="left:1.88rem;width:7.52rem"><u>60</u></i><span class="tx r" style="left:10.60rem">Масло жидкое, но не кипит.</span></div></div><div class="gr" data-f="1"><b class="n">03</b><span class="o">Отделить три желтка</span><span class="w"><b>Чем</b>миска<b>Из чего</b>яйца, 3 шт.</span><div class="ch"><i class="bar" style="left:9.40rem;width:3.76rem"><u>30</u></i><span class="tx r" style="left:14.36rem">В миске нет белка и скорлупы.</span></div></div><div class="gr" data-f="1"><b class="n">04</b><span class="o">Добавить уксус на эстрагоне</span><span class="w"><b>Чем</b>ложка<b>Из чего</b>уксус, 2 ч. л.</span><div class="ch"><i class="bar" style="left:13.16rem;width:0.63rem"><u>5</u></i><span class="tx r" style="left:17.16rem">Можно заменить белым винным.</span></div></div><div class="gr" data-f="2"><b class="n">05</b><span class="o">Взбить желтки на водяной бане</span><span class="w"><b>Чем</b>миска, венчик</span><div class="ch"><i class="bar" style="left:13.79rem;width:11.28rem"><u>90</u></i><span class="bd" style="left:25.57rem"><b class="rk rk-Q">Q</b></span><span class="tx r" style="left:29.87rem">Дно миски не касается воды.</span></div></div><div class="gr" data-f="2"><b class="n">06</b><span class="o">Влить масло тонкой струйкой</span><span class="w"><b>Чем</b>сотейник, венчик<b>Из чего</b>масло</span><div class="ch"><i class="bar" style="left:25.07rem;width:7.52rem"><u>60</u></i><span class="tx r" style="left:33.79rem">Взбивать без остановки.</span></div></div><div class="gr" data-f="2"><b class="n">07</b><span class="o">Приправить соус</span><span class="w"><b>Чем</b>венчик<b>Из чего</b>соль, перец, лимон</span><div class="ch"><i class="bar" style="left:32.59rem;width:1.88rem"><u>15</u></i><span class="tx r" style="left:36.59rem">Густой, держится на ложке.</span></div></div><div class="gr" data-f="2"><b class="n">08</b><span class="o">Разрезать маффины пополам</span><span class="w"><b>Чем</b>доска, нож<b>Из чего</b>маффины, 2 шт.</span><div class="ch"><i class="bar" style="left:34.47rem;width:1.88rem"><u>15</u></i><span class="tx r" style="left:38.47rem">Ладонь сверху, нож горизонтально.</span></div></div><div class="gr" data-f="3"><b class="n">09</b><span class="o">Обжарить пармскую ветчину</span><span class="w"><b>Чем</b>сковорода, щипцы<b>Из чего</b>ветчина, 4 шт.</span><div class="ch"><i class="bar s" style="left:36.35rem;width:11.28rem"><u>90</u></i><span class="bd" style="left:48.13rem"><b class="rk rk-S">S</b></span><span class="tx l" style="right:53.85rem">Только щипцами: жир брызгает.</span></div></div><div class="gr" data-f="3"><b class="n">10</b><span class="o">Поджарить маффины</span><span class="w"><b>Чем</b>сковорода<b>Из чего</b>маффины</span><div class="ch"><i class="bar" style="left:47.63rem;width:7.52rem"><u>60</u></i><span class="tx l" style="right:42.57rem">Срезом вниз, до золотистого цвета.</span></div></div><div class="gr" data-f="3"><b class="n">11</b><span class="o">Подготовить воду для пашот</span><span class="w"><b>Чем</b>кастрюля<b>Из чего</b>вода, соль, уксус</span><div class="ch"><i class="bar" style="left:55.15rem;width:2.51rem"><u>20</u></i><span class="tx l" style="right:35.05rem">Уксус помогает белку схватиться.</span></div></div><div class="gr" data-f="3"><b class="n">12</b><span class="o">Выложить ветчину на маффины</span><span class="w"><b>Чем</b>тарелка, щипцы<b>Из чего</b>ветчина</span><div class="ch"><i class="bar" style="left:57.66rem;width:1.88rem"><u>15</u></i><span class="tx l" style="right:32.54rem">Собираем основу, пока греется вода.</span></div></div><div class="gr" data-f="4"><b class="n">13</b><span class="o">Убавить огонь, сделать воронку</span><span class="w"><b>Чем</b>ложка</span><div class="ch"><i class="bar" style="left:59.54rem;width:1.25rem"><u>10</u></i><span class="bd" style="left:62.84rem"><b class="rk rk-Q">Q</b></span><span class="tx l" style="right:30.66rem">Вода едва кипит, не бурлит.</span></div></div><div class="gr" data-f="4"><b class="n">14</b><span class="o">Сварить яйца пашот</span><span class="w"><b>Чем</b>чашка, кастрюля<b>Из чего</b>яйца, 4 шт.</span><div class="ch"><i class="bar s" style="left:60.80rem;width:22.56rem"><u>180</u></i><span class="bd" style="left:83.86rem"><b class="rk rk-S">S</b></span><span class="tx l" style="right:29.40rem">Чашку опускать к самой воде.</span></div></div><div class="gr" data-f="4"><b class="n">15</b><span class="o">Вынуть и обсушить яйца</span><span class="w"><b>Чем</b>шумовка, салфетка</span><div class="ch"><i class="bar" style="left:83.36rem;width:2.51rem"><u>20</u></i><span class="tx l" style="right:6.84rem">Срезать лохмотья белка.</span></div></div><div class="gr" data-f="4"><b class="n">16</b><span class="o">Выложить яйца, полить соусом</span><span class="w"><b>Чем</b>ложка<b>Из чего</b>соус, соль, перец</span><div class="ch"><i class="bar" style="left:85.87rem;width:3.13rem"><u>25</u></i><span class="tx l" style="right:4.33rem">Покрыть яйцо соусом за один раз.</span></div></div></div>
+</section>
+
+<section class="kt" data-d="15,60,30,5,90,60,15,15,90,60,20,15,10,180,20,25" data-sec="СОП / СОК · операционная карта">
+  <img class="kp" data-f="0" src="img/gen/k-01.jpg" alt="Поставить воду для водяной бани"><img class="kp" data-f="1" src="img/gen/k-02.jpg" alt="Растопить сливочное масло"><img class="kp" data-f="2" src="img/gen/k-03.jpg" alt="Отделить три желтка"><img class="kp" data-f="3" src="img/gen/k-04.jpg" alt="Добавить уксус на эстрагоне"><img class="kp" data-f="4" src="img/gen/k-05.jpg" alt="Взбить желтки на водяной бане"><img class="kp" data-f="5" src="img/gen/k-06.jpg" alt="Влить масло тонкой струйкой"><img class="kp" data-f="6" src="img/gen/k-07.jpg" alt="Приправить соус"><img class="kp" data-f="7" src="img/gen/k-08.jpg" alt="Разрезать маффины пополам"><img class="kp" data-f="8" src="img/gen/k-09.jpg" alt="Обжарить пармскую ветчину"><img class="kp" data-f="9" src="img/gen/k-10.jpg" alt="Поджарить маффины"><img class="kp" data-f="10" src="img/gen/k-11.jpg" alt="Подготовить воду для пашот"><img class="kp" data-f="11" src="img/gen/k-12.jpg" alt="Выложить ветчину на маффины"><img class="kp" data-f="12" src="img/gen/k-13.jpg" alt="Убавить огонь, сделать воронку"><img class="kp" data-f="13" src="img/gen/k-14.jpg" alt="Сварить яйца пашот"><img class="kp" data-f="14" src="img/gen/k-15.jpg" alt="Вынуть и обсушить яйца"><img class="kp" data-f="15" src="img/gen/k-16.jpg" alt="Выложить яйца, полить соусом">
+  <div class="sh"></div>
+  <p class="kick"><b>Задание 2</b>СОП / СОК · стандартная операционная карта</p>
+  <div class="kc" data-f="0"><p class="ks">Этап 1 из 3 · Голландский соус</p><p class="kn"><b>01</b><span>15 с</span></p><h3>Поставить воду для водяной бани</h3><p class="kg">Вода на огне, пламя под дном</p></div><div class="kc" data-f="1"><p class="ks">Этап 1 из 3 · Голландский соус</p><p class="kn"><b>02</b><span>60 с</span></p><h3>Растопить сливочное масло</h3><p class="kg">Масло жидкое, без пены</p></div><div class="kc" data-f="2"><p class="ks">Этап 1 из 3 · Голландский соус</p><p class="kn"><b>03</b><span>30 с</span></p><h3>Отделить три желтка</h3><p class="kg">Три чистых желтка</p></div><div class="kc" data-f="3"><p class="ks">Этап 1 из 3 · Голландский соус</p><p class="kn"><b>04</b><span>5 с</span></p><h3>Добавить уксус на эстрагоне</h3><p class="kg">Уксус в миске с желтками</p></div><div class="kc" data-f="4"><p class="ks">Этап 1 из 3 · Голландский соус</p><p class="kn"><b>05</b><span>90 с</span></p><h3>Взбить желтки на водяной бане</h3><p class="kg">Смесь густая и кремовая</p><p class="kr"><b class="rk rk-Q">Q</b>Дно миски не касается воды.</p></div><div class="kc" data-f="5"><p class="ks">Этап 1 из 3 · Голландский соус</p><p class="kn"><b>06</b><span>60 с</span></p><h3>Влить масло тонкой струйкой</h3><p class="kg">Соус однородный, не расслоился</p></div><div class="kc" data-f="6"><p class="ks">Этап 1 из 3 · Голландский соус</p><p class="kn"><b>07</b><span>15 с</span></p><h3>Приправить соус</h3><p class="kg">Соус держится на ложке</p></div><div class="kc" data-f="7"><p class="ks">Этап 2 из 3 · Основа и вода</p><p class="kn"><b>08</b><span>15 с</span></p><h3>Разрезать маффины пополам</h3><p class="kg">Четыре ровные половинки</p></div><div class="kc" data-f="8"><p class="ks">Этап 2 из 3 · Основа и вода</p><p class="kn"><b>09</b><span>90 с</span></p><h3>Обжарить пармскую ветчину</h3><p class="kg">Ветчина хрустит, не подгорела</p><p class="kr"><b class="rk rk-S">S</b>Только щипцами: жир брызгает.</p></div><div class="kc" data-f="9"><p class="ks">Этап 2 из 3 · Основа и вода</p><p class="kn"><b>10</b><span>60 с</span></p><h3>Поджарить маффины</h3><p class="kg">Срез золотистый и сухой</p></div><div class="kc" data-f="10"><p class="ks">Этап 2 из 3 · Основа и вода</p><p class="kn"><b>11</b><span>20 с</span></p><h3>Подготовить воду для пашот</h3><p class="kg">Вода посолена, уксус добавлен</p></div><div class="kc" data-f="11"><p class="ks">Этап 2 из 3 · Основа и вода</p><p class="kn"><b>12</b><span>15 с</span></p><h3>Выложить ветчину на маффины</h3><p class="kg">Ветчина на каждой половинке</p></div><div class="kc" data-f="12"><p class="ks">Этап 3 из 3 · Пашот и подача</p><p class="kn"><b>13</b><span>10 с</span></p><h3>Убавить огонь, сделать воронку</h3><p class="kg">Вода крутится, но не бурлит</p><p class="kr"><b class="rk rk-Q">Q</b>Вода едва кипит, не бурлит.</p></div><div class="kc" data-f="13"><p class="ks">Этап 3 из 3 · Пашот и подача</p><p class="kn"><b>14</b><span>180 с</span></p><h3>Сварить яйца пашот</h3><p class="kg">Яйцо всплыло, белок схватился</p><p class="kr"><b class="rk rk-S">S</b>Чашку опускать к самой воде.</p></div><div class="kc" data-f="14"><p class="ks">Этап 3 из 3 · Пашот и подача</p><p class="kn"><b>15</b><span>20 с</span></p><h3>Вынуть и обсушить яйца</h3><p class="kg">На полотенце нет лишней воды</p></div><div class="kc" data-f="15"><p class="ks">Этап 3 из 3 · Пашот и подача</p><p class="kn"><b>16</b><span>25 с</span></p><h3>Выложить яйца, полить соусом</h3><p class="kg">Яйцо целиком под соусом</p></div>
+  <svg class="ck" viewBox="0 0 200 224"><g transform="translate(0 24)"><rect x="91" y="-22" width="18" height="16" rx="3" fill="#dda62f"/><rect x="96" y="-8" width="8" height="10" fill="#dda62f"/><circle cx="100" cy="100" r="96" fill="rgba(11,8,6,.72)" stroke="#dda62f" stroke-width="5"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(0 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(6 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(12 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(18 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(24 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(30 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(36 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(42 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(48 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(54 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(60 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(66 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(72 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(78 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(84 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(90 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(96 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(102 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(108 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(114 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(120 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(126 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(132 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(138 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(144 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(150 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(156 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(162 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(168 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(174 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(180 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(186 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(192 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(198 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(204 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(210 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(216 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(222 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(228 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(234 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(240 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(246 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(252 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(258 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(264 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(270 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(276 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(282 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(288 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(294 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(300 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(306 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(312 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(318 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(324 100 100)"/><line x1="100" y1="14" x2="100" y2="26" stroke="#f4ecde" stroke-width="2.4" opacity="1" transform="rotate(330 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(336 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(342 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(348 100 100)"/><line x1="100" y1="17" x2="100" y2="22" stroke="#f4ecde" stroke-width="1" opacity="0.55" transform="rotate(354 100 100)"/><g class="nm"><text x="100.0" y="44.0">60</text><text x="162.0" y="106.0">15</text><text x="100.0" y="168.0">30</text><text x="38.0" y="106.0">45</text></g><text class="dg" x="100" y="146">0:03</text><g class="hd" transform="rotate(18 100 100)"><line x1="100" y1="116" x2="100" y2="30" stroke="#e23b2e" stroke-width="3.4" stroke-linecap="round"/></g><circle cx="100" cy="100" r="6" fill="#e23b2e"/></g></svg>
+  <div class="kb"><b class="now">0:15</b><span>из 11:50</span><i class="opn">операция 01 · 15 с</i></div>
+  <div class="tl"><i data-f="0" style="flex:15"></i><i data-f="1" style="flex:60"></i><i data-f="2" style="flex:30"></i><i data-f="3" style="flex:5"></i><i data-f="4" style="flex:90"></i><i data-f="5" style="flex:60"></i><i data-f="6" style="flex:15"></i><i data-f="7" style="flex:15"></i><i data-f="8" style="flex:90"></i><i data-f="9" style="flex:60"></i><i data-f="10" style="flex:20"></i><i data-f="11" style="flex:15"></i><i data-f="12" style="flex:10"></i><i data-f="13" style="flex:180"></i><i data-f="14" style="flex:20"></i><i data-f="15" style="flex:25"></i></div>
+</section>
+
+<section class="sk ponly" data-sec="СОП / СОК · лист · 1 из 4">
+  <p class="kick"><b>Задание 2</b>СОП / СОК · стандартная операционная карта</p><div class="strip"><figure data-f="1"><img src="img/gen/k-01.jpg" alt=""><figcaption><p class="k"><b>01</b><i>15 с</i></p><h3>Поставить воду для водяной бани</h3><p class="sg">Вода на огне, пламя под дном</p></figcaption></figure><figure data-f="2"><img src="img/gen/k-02.jpg" alt=""><figcaption><p class="k"><b>02</b><i>60 с</i></p><h3>Растопить сливочное масло</h3><p class="sg">Масло жидкое, без пены</p></figcaption></figure><figure data-f="3"><img src="img/gen/k-03.jpg" alt=""><figcaption><p class="k"><b>03</b><i>30 с</i></p><h3>Отделить три желтка</h3><p class="sg">Три чистых желтка</p></figcaption></figure><figure data-f="4"><img src="img/gen/k-04.jpg" alt=""><figcaption><p class="k"><b>04</b><i>5 с</i></p><h3>Добавить уксус на эстрагоне</h3><p class="sg">Уксус в миске с желтками</p></figcaption></figure></div>
+  <h2>Соус: баня<br>и желтки</h2>
+  <div class="sqe"><div><b><b class="rk rk-S">S</b>Безопасность</b>Кастрюля на задней конфорке, ручкой внутрь.</div><div><b><b class="rk rk-Q">Q</b>Качество</b>В миске нет белка и скорлупы.</div><div><b><b class="rk rk-E">E</b>Среда</b>Скорлупу сразу в отходы.</div></div>
+</section>
+
+<section class="sk ponly" data-sec="СОП / СОК · лист · 2 из 4">
+  <p class="kick"><b>Задание 2</b>СОП / СОК · стандартная операционная карта</p><div class="strip"><figure data-f="1"><img src="img/gen/k-05.jpg" alt=""><figcaption><p class="k"><b>05</b><b class="rk rk-Q">Q</b><i>90 с</i></p><h3>Взбить желтки на водяной бане</h3><p class="sg">Смесь густая и кремовая</p></figcaption></figure><figure data-f="2"><img src="img/gen/k-06.jpg" alt=""><figcaption><p class="k"><b>06</b><i>60 с</i></p><h3>Влить масло тонкой струйкой</h3><p class="sg">Соус однородный, не расслоился</p></figcaption></figure><figure data-f="3"><img src="img/gen/k-07.jpg" alt=""><figcaption><p class="k"><b>07</b><i>15 с</i></p><h3>Приправить соус</h3><p class="sg">Соус держится на ложке</p></figcaption></figure><figure data-f="4"><img src="img/gen/k-08.jpg" alt=""><figcaption><p class="k"><b>08</b><i>15 с</i></p><h3>Разрезать маффины пополам</h3><p class="sg">Четыре ровные половинки</p></figcaption></figure></div>
+  <h2>Соус готов,<br>режем маффины</h2>
+  <div class="sqe"><div><b><b class="rk rk-S">S</b>Безопасность</b>Миску держим сухой прихваткой: пар.</div><div><b><b class="rk rk-Q">Q</b>Качество</b>Соус густой, держится на ложке.</div><div><b><b class="rk rk-E">E</b>Среда</b>Остатки масла не сливаем в раковину.</div></div>
+</section>
+
+<section class="sk ponly" data-sec="СОП / СОК · лист · 3 из 4">
+  <p class="kick"><b>Задание 2</b>СОП / СОК · стандартная операционная карта</p><div class="strip"><figure data-f="1"><img src="img/gen/k-09.jpg" alt=""><figcaption><p class="k"><b>09</b><b class="rk rk-S">S</b><i>90 с</i></p><h3>Обжарить пармскую ветчину</h3><p class="sg">Ветчина хрустит, не подгорела</p></figcaption></figure><figure data-f="2"><img src="img/gen/k-10.jpg" alt=""><figcaption><p class="k"><b>10</b><i>60 с</i></p><h3>Поджарить маффины</h3><p class="sg">Срез золотистый и сухой</p></figcaption></figure><figure data-f="3"><img src="img/gen/k-11.jpg" alt=""><figcaption><p class="k"><b>11</b><i>20 с</i></p><h3>Подготовить воду для пашот</h3><p class="sg">Вода посолена, уксус добавлен</p></figcaption></figure><figure data-f="4"><img src="img/gen/k-12.jpg" alt=""><figcaption><p class="k"><b>12</b><i>15 с</i></p><h3>Выложить ветчину на маффины</h3><p class="sg">Ветчина на каждой половинке</p></figcaption></figure></div>
+  <h2>Ветчина, маффины<br>и вода</h2>
+  <div class="sqe"><div><b><b class="rk rk-S">S</b>Безопасность</b>Ветчину переворачиваем только щипцами.</div><div><b><b class="rk rk-Q">Q</b>Качество</b>Срез маффина золотистый и сухой.</div><div><b><b class="rk rk-E">E</b>Среда</b>Жир от ветчины идёт на маффины, не в отходы.</div></div>
+</section>
+
+<section class="sk ponly" data-sec="СОП / СОК · лист · 4 из 4">
+  <p class="kick"><b>Задание 2</b>СОП / СОК · стандартная операционная карта</p><div class="strip"><figure data-f="1"><img src="img/gen/k-13.jpg" alt=""><figcaption><p class="k"><b>13</b><b class="rk rk-Q">Q</b><i>10 с</i></p><h3>Убавить огонь, сделать воронку</h3><p class="sg">Вода крутится, но не бурлит</p></figcaption></figure><figure data-f="2"><img src="img/gen/k-14.jpg" alt=""><figcaption><p class="k"><b>14</b><b class="rk rk-S">S</b><i>180 с</i></p><h3>Сварить яйца пашот</h3><p class="sg">Яйцо всплыло, белок схватился</p></figcaption></figure><figure data-f="3"><img src="img/gen/k-15.jpg" alt=""><figcaption><p class="k"><b>15</b><i>20 с</i></p><h3>Вынуть и обсушить яйца</h3><p class="sg">На полотенце нет лишней воды</p></figcaption></figure><figure data-f="4"><img src="img/gen/k-16.jpg" alt=""><figcaption><p class="k"><b>16</b><i>25 с</i></p><h3>Выложить яйца, полить соусом</h3><p class="sg">Яйцо целиком под соусом</p></figcaption></figure></div>
+  <h2>Пашот<br>и подача</h2>
+  <div class="sqe"><div><b><b class="rk rk-S">S</b>Безопасность</b>Чашку опускаем к самой воде.</div><div><b><b class="rk rk-Q">Q</b>Качество</b>Яйцо всплыло, белок плотный, желток жидкий.</div><div><b><b class="rk rk-E">E</b>Среда</b>Огонь выключаем сразу после пашот.</div></div>
+</section>
+
+<section class="rz b" data-sec="СОП / СОК · зоны внимания">
+  <p class="kick"><b>Задание 2</b>СОП / СОК · особые зоны внимания</p>
+  <h2>Четыре момента, где<br>ошибаются чаще всего</h2>
+  <div class="grid"><div class="c" data-f="1"><span class="n">05</span><h3><b class="rk rk-Q">Q</b>Водяная баня</h3><p><b class="sm">Риск</b>Миска касается воды, желтки сворачиваются.</p><p><b class="sm">Как надо</b>Вода едва кипит, между миской и водой зазор.</p></div><div class="c" data-f="2"><span class="n">09</span><h3><b class="rk rk-S">S</b>Горячий жир</h3><p><b class="sm">Риск</b>Жир от ветчины брызгает на руки.</p><p><b class="sm">Как надо</b>Выкладываем и переворачиваем только щипцами.</p></div><div class="c" data-f="3"><span class="n">13</span><h3><b class="rk rk-Q">Q</b>Вода для пашот</h3><p><b class="sm">Риск</b>Бурное кипение рвёт белок.</p><p><b class="sm">Как надо</b>Убавить огонь и сделать воронку.</p></div><div class="c" data-f="4"><span class="n">14</span><h3><b class="rk rk-S">S</b>Яйцо в кипяток</h3><p><b class="sm">Риск</b>Брызги, если бросать яйцо с высоты.</p><p><b class="sm">Как надо</b>Чашку опускаем к самой воде.</p></div></div>
+  <img class="ph" src="img/gen/k-05.jpg" alt="">
+</section>
+
+<section class="op" data-sec="OPL · точечный урок">
+  <p class="kick"><b>Задание 3</b>OPL · точечный урок к операциям 13–14</p>
+  <h2>Пашот не любит<br>бурного кипения</h2>
+  <div class="tg"><p>Одна ошибка, которая портит яйцо пашот чаще всего.</p></div>
+  <div class="p nok" data-f="1" style="left:11rem"><img src="img/gen/nok.jpg" alt="Белок разорвало в кипятке"><div><strong>NOK</strong><em>так не надо</em><h3>Вода бурлит, яйцо бросили сверху</h3><p>Кипяток рвёт белок на лохмотья, желток плавает отдельно.</p><p>Яйцо не держит форму, на маффин течёт вода.</p></div></div>
+  <div class="p ok" data-f="2" style="left:97rem"><img src="img/gen/ok.jpg" alt="Аккуратное яйцо в воронке"><div><strong>OK</strong><em>так правильно</em><h3>Огонь меньше, воронка, чашка у воды</h3><p>Вода едва кипит и крутится, яйцо скользит из чашки в центр.</p><p>Белок оборачивается вокруг желтка, через 3 минуты яйцо всплывает.</p></div></div>
+  <p class="chk">Проверка: яйцо всплыло, белок плотный, желток жидкий.</p>
+</section>
+
+<section class="en">
+  <i class="x" style="left:120rem;top:16rem"></i><i class="x o" style="left:70rem;top:80rem"></i>
+  <h1>Спасибо</h1>
+  <p class="q">Ваши вопросы?</p>
+  <img class="food" src="img/gen/hero.png" alt="Яйца Бенедикт">
+  <img class="chef" src="img/gen/chef-ok.png" alt="">
+  <p class="team">Разработчики: <b data-edit="team">Гамкрелидзе Екатерина, Симонова Дарья, Кунцевич Ксения, Медведева Анастасия, Романко Оксана</b></p>
+  <div class="ft"><span>Операционный менеджмент · ВШБ НИУ ВШЭ · семинар 4</span><span>2026</span></div>
+</section>
+</div>
+<div id="prog"></div>
+<script>
+const $$=(s,e=document)=>[...e.querySelectorAll(s)];
+const secs=$$('section:not(.ponly)'),N=secs.length,Q=new URLSearchParams(location.search),STILL=Q.has('still');
+secs.forEach((s,i)=>{s.insertAdjacentHTML('beforeend',`<div class="logo"># Бенедикт</div>`+(s.dataset.sec?`<div class="ft"><span>${s.dataset.lg||'Яйца Бенедикт · стандарт операции'}</span><span>${s.dataset.sec}<b>${String(i+1).padStart(2,'0')} / ${N}</b></span></div>`:''));
+ s._max=Math.max(0,...$$('[data-f]',s).map(e=>+e.dataset.f))});
+let cur=0,step=0;
+function paint(){const s=secs[cur];$$('[data-f]',s).forEach(e=>{e.classList.toggle('in',+e.dataset.f<=step);e.classList.toggle('cur',+e.dataset.f===step)});if(s.classList.contains('kt'))tick(s)}
+let raf=0;const mmss=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+function tick(s){cancelAnimationFrame(raf);const d=s.dataset.d.split(',').map(Number),dur=d[step],t0=d.slice(0,step).reduce((a,b)=>a+b,0);
+ const now=s.querySelector('.now'),dg=s.querySelector('.dg'),hd=s.querySelector('.hd'),seg=s.querySelector('.tl i.cur');
+ s.querySelector('.opn').textContent='операция '+String(step+1).padStart(2,'0')+' · '+dur+' с';
+ const set=t=>{now.textContent=dg.textContent=mmss(t+.001);hd.setAttribute('transform','rotate('+(t*6)+' 100 100)');seg&&seg.style.setProperty('--p',((t-t0)/dur*100)+'%')};
+ if(STILL){set(t0+dur);return}
+ const A=Math.min(dur,3+dur/30),st=performance.now();(function f(){const e=Math.min(dur,(performance.now()-st)/1000*dur/A);set(t0+e);if(e<dur)raf=requestAnimationFrame(f)})()}
+function show(i,st){cur=Math.max(0,Math.min(N-1,i));step=st==='end'?secs[cur]._max:(st||0);secs.forEach((s,k)=>s.classList.toggle('on',k===cur));paint();document.getElementById('prog').style.width=(cur/(N-1)*100)+'%';try{history.replaceState(null,'',location.search+'#'+(cur+1))}catch{}}
+function next(){if(step<secs[cur]._max){step++;paint()}else if(cur<N-1)show(cur+1)}
+function prev(){if(step>0){step--;paint()}else if(cur>0)show(cur-1,'end')}
+addEventListener('keydown',e=>{if(e.target.dataset&&e.target.dataset.edit!==undefined){if(e.key==='Enter'||e.key==='Escape'){e.preventDefault();e.target.blur()}return}
+ if(e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key;
+ if(['ArrowRight','PageDown',' ','Enter','ArrowDown'].includes(k)){e.preventDefault();if(!e.repeat)next()}
+ else if(['ArrowLeft','PageUp','ArrowUp','Backspace'].includes(k)){e.preventDefault();if(!e.repeat)prev()}
+ else if(k==='Home')show(0);else if(k==='End')show(N-1,'end');
+ else if(/^[fFаА]$/.test(k)){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()}});
+addEventListener('click',e=>{if(e.target.closest('[data-edit]'))return;if(document.activeElement?.dataset?.edit!==undefined){document.activeElement.blur();return}e.clientX<innerWidth*.15?prev():next()});
+$$('[data-edit]').forEach(el=>{el.contentEditable='true';el.spellcheck=false;const key='bene2-'+el.dataset.edit;try{if(localStorage[key])el.textContent=localStorage[key]}catch{}
+ el.addEventListener('input',()=>{$$(`[data-edit="${el.dataset.edit}"]`).forEach(o=>o!==el&&(o.textContent=el.textContent));try{localStorage[key]=el.textContent}catch{}})});
+if(STILL)document.documentElement.classList.add('still');
+const fit=()=>document.documentElement.style.fontSize=Math.min(innerWidth/192,innerHeight/108)+'px';fit();addEventListener('resize',fit);
+$$('section.ponly').forEach(s=>s.insertAdjacentHTML('beforeend','<div class="logo"># Бенедикт</div><div class="ft"><span>Яйца Бенедикт · стандарт операции</span><span>'+s.dataset.sec+'</span></div>'));
+show((parseInt(location.hash.slice(1))||1)-1,Q.has('f')?+Q.get('f'):(STILL?'end':0));
+</script>
+</body></html>
